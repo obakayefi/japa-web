@@ -1,16 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono,  Barlow, Barlow_Condensed} from "next/font/google";
+import { Barlow, Barlow_Condensed} from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 const barlowCondensed = Barlow_Condensed({
   variable: "--font-barlow-condensed",
@@ -26,8 +16,8 @@ const barlow = Barlow({
 
 
 export const metadata: Metadata = {
-  title: "Japa",
-  description: "An awesome endless runner you can't stop playing.",
+  title: "Japa — The Streets Are Yours",
+  description: "Run through vibrant African streets in Japa, a fast-paced 3D endless runner by Kayefi Studios.",
 };
 
 export default function RootLayout({
