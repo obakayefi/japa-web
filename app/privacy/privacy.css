@@ -1,0 +1,11 @@
+.privacy-content h3 {
+  font-family: var(--font-barlow-condensed), sans-serif;
+  font-size: 23px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 23px 0 12px;
+}
+.privacy-table-wrap { overflow-x: auto; margin: 0 0 18px; }
+.privacy-content table { border-collapse: collapse; width: 100%; font-size: 15px; text-align: left; }
+.privacy-content th, .privacy-content td { border: 1px solid var(--line); padding: 10px 12px; vertical-align: top; }
+.privacy-content th { background: #e8e4da; font-weight: 700; }

@@ -1,0 +1,570 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kayefi Studios (\"Kayefi\", \"we\", \"us\" or \"our\") operates JAPA, an African-inspired competitive street-skating game."
+      },
+      {
+        "type": "paragraph",
+        "text": "This Privacy Policy explains how we collect, use, disclose, store and protect personal information when you use JAPA, visit our website, create an account, make a purchase or contact our support team."
+      },
+      {
+        "type": "paragraph",
+        "text": "We are committed to handling personal information responsibly and in accordance with applicable Nigerian data protection law, including the Nigeria Data Protection Act 2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Please read this policy carefully."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Who Controls Your Personal Information?",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The data controller responsible for the processing described in this policy is:"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Organisation:** Kayefi Studios\n**Registered legal name:** Japa Interactive\n**Registered address:** Liberty Estate, Indepence Layout, Enugu. \n**Privacy contact:** help@japahq.xyz"
+      },
+      {
+        "type": "paragraph",
+        "text": "The final published policy must identify the correct legal entity responsible for JAPA."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Personal Information We Collect",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The information we collect depends on the features you use and the information you provide."
+      },
+      {
+        "type": "heading",
+        "text": "3.1 Account and Registration Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "This may include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Username.",
+          "Email address.",
+          "Phone number, if requested.",
+          "Account identifier.",
+          "Password authentication data, stored using appropriate security methods.",
+          "Account creation date.",
+          "Account status and account preferences."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3.2 Gameplay Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "When you play JAPA, we may process:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Gameplay sessions.",
+          "Scores and distance records.",
+          "Leaderboard positions.",
+          "Game progression.",
+          "Collectible and power-up activity.",
+          "Location-access entitlement records.",
+          "Gameplay events required to operate and secure the game."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We use this information to operate gameplay features, maintain leaderboards, investigate technical problems and detect manipulation."
+      },
+      {
+        "type": "heading",
+        "text": "3.3 Purchase and Transaction Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "When you purchase a digital product, we may process:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Purchased item.",
+          "Purchase amount and currency.",
+          "Transaction reference.",
+          "Payment status.",
+          "Date and time of transaction.",
+          "Refund or reversal status.",
+          "Related customer-support records."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Payments may be processed by third-party payment providers. We may receive transaction confirmation and other payment-related information required to fulfil purchases and reconcile transactions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Paystack."
+      },
+      {
+        "type": "heading",
+        "text": "3.4 Device and Technical Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "Depending on the technical implementation, we may collect:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Device type.",
+          "Operating system.",
+          "Browser type and version.",
+          "IP address.",
+          "Application or browser session identifiers.",
+          "Error logs.",
+          "Performance and diagnostic information.",
+          "Security-related events."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This information helps us maintain compatibility, diagnose errors, prevent abuse and protect JAPA."
+      },
+      {
+        "type": "heading",
+        "text": "3.5 Customer Support Information"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you contact us, we may process:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Your contact details.",
+          "The contents of your message.",
+          "Screenshots or files you voluntarily provide.",
+          "Transaction references.",
+          "Our correspondence and resolution records."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Please avoid sending unnecessary sensitive personal information through support channels."
+      },
+      {
+        "type": "heading",
+        "text": "3.6 Information We Do Not Claim to Collect"
+      },
+      {
+        "type": "paragraph",
+        "text": "We will not state that JAPA collects precise GPS location, contact lists, biometric information, camera recordings, microphone recordings or other sensitive device information unless the relevant feature is implemented and the collection is properly disclosed."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Why We Use Personal Information",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We process personal information for the following purposes:"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Purpose",
+            "Examples"
+          ],
+          [
+            "Account operation",
+            "Registration, login, account recovery"
+          ],
+          [
+            "Gameplay",
+            "Scores, progress, game sessions and leaderboards"
+          ],
+          [
+            "Purchase fulfilment",
+            "Payment confirmation and digital-item delivery"
+          ],
+          [
+            "Security",
+            "Fraud prevention, account protection and abuse detection"
+          ],
+          [
+            "Customer support",
+            "Investigating complaints and responding to requests"
+          ],
+          [
+            "Product improvement",
+            "Diagnosing errors and improving performance"
+          ],
+          [
+            "Legal obligations",
+            "Maintaining records and responding to lawful requests"
+          ],
+          [
+            "Communications",
+            "Service announcements and permitted promotional messages"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Lawful Bases for Processing",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Depending on the purpose and circumstances, we may rely on one or more lawful bases recognised by applicable data protection law, including:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Performance of a contract with you.",
+          "Compliance with a legal obligation.",
+          "Legitimate interests, where those interests do not override your rights.",
+          "Your consent, where consent is required or relied upon."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Where we rely on consent, you may withdraw it. Withdrawal does not invalidate processing that was lawful before the withdrawal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where we rely on legitimate interests, we will consider the impact on your rights and provide further information where appropriate."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Payment Processing and Third Parties",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may use third-party providers to support JAPA's operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "These may include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Payment processing providers.",
+          "Hosting and infrastructure providers.",
+          "Authentication and account-security providers.",
+          "Analytics and diagnostic providers.",
+          "Customer-support tools."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**Payment provider:** Paystack."
+      },
+      {
+        "type": "paragraph",
+        "text": "Payment providers may process personal information under their own contractual and privacy arrangements."
+      },
+      {
+        "type": "paragraph",
+        "text": "We will not sell your personal information to third parties."
+      },
+      {
+        "type": "paragraph",
+        "text": "We may share information with service providers only where necessary for an identified business purpose, subject to appropriate contractual and legal safeguards."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Sharing Personal Information",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may disclose personal information:"
+      },
+      {
+        "type": "ordered",
+        "items": [
+          "To service providers supporting JAPA.",
+          "To financial institutions or payment providers where required to process or verify transactions.",
+          "To professional advisers where reasonably necessary.",
+          "To regulators, courts or law-enforcement authorities where legally required.",
+          "In connection with a corporate restructuring or transfer, subject to applicable law and appropriate safeguards."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We do not authorise service providers to use personal information for unrelated purposes merely because they provide services to us."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Data Security",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We use appropriate technical and organisational measures intended to protect personal information against unauthorised access, alteration, disclosure, loss or destruction."
+      },
+      {
+        "type": "paragraph",
+        "text": "Depending on the actual implementation, these measures may include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Access restrictions.",
+          "Secure authentication.",
+          "Encryption in transit.",
+          "Protected database access.",
+          "Security monitoring.",
+          "Backup and recovery procedures.",
+          "Internal access controls."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The final published policy must describe only controls that Kayefi has actually implemented and can maintain."
+      },
+      {
+        "type": "paragraph",
+        "text": "No internet-based service can guarantee absolute security."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Data Retention",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We retain personal information only for as long as reasonably necessary for the purpose for which it was collected, subject to legal, regulatory, accounting, security and dispute-resolution requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Retention periods will vary by data category."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Account information may be retained while an account remains active and for a reasonable period afterwards",
+          "Transaction records may be retained for applicable accounting and legal obligations.",
+          "Gameplay and security records may be retained for operational, fraud-prevention and dispute-resolution purposes.",
+          "Support records may be retained for the time necessary to resolve and document the relevant issue."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "When information is no longer required, we will securely delete or anonymise it where reasonably practicable and legally permitted."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Your Data Protection Rights",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Subject to applicable law, you may have the right to:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Request access to personal information we hold about you.",
+          "Request correction of inaccurate or incomplete information.",
+          "Request deletion of personal information in appropriate circumstances.",
+          "Object to certain processing activities.",
+          "Request restriction of processing where applicable.",
+          "Request data portability where legally available.",
+          "Withdraw consent where processing relies on consent.",
+          "Lodge a complaint with the relevant data protection authority."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "To exercise your rights, contact:"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Privacy email:** help@japahq.xyz"
+      },
+      {
+        "type": "paragraph",
+        "text": "We may need to verify your identity before responding to a request."
+      },
+      {
+        "type": "paragraph",
+        "text": "We will respond within the timeframe required by applicable law."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "International Data Transfers",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA's initial market is Nigeria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some service providers may operate infrastructure or process information outside Nigeria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where personal information is transferred internationally, we will take the steps required by applicable Nigerian data protection law, including assessing the transfer mechanism, recipient safeguards and any applicable legal requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "The countries and service providers involved must be identified in our internal data-processing inventory."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Cookies and Similar Technologies",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Where JAPA or its website uses cookies, local storage or similar technologies, these may support:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Authentication.",
+          "Session management.",
+          "Security.",
+          "User preferences.",
+          "Performance monitoring.",
+          "Analytics, where enabled."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We will provide appropriate notices and consent controls where required by applicable law."
+      },
+      {
+        "type": "paragraph",
+        "text": "The final version of this policy must reflect the actual technologies used by the website and game."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Marketing Communications",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may send necessary service communications relating to accounts, purchases, security and changes to JAPA."
+      },
+      {
+        "type": "paragraph",
+        "text": "Promotional messages will be handled in accordance with applicable consent and direct-marketing requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where applicable, you will be able to unsubscribe or update your communication preferences."
+      },
+      {
+        "type": "paragraph",
+        "text": "Unsubscribing from promotional messages will not prevent us from sending essential service or security communications."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Children's Privacy",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA is intended for users aged 18 years and above."
+      },
+      {
+        "type": "paragraph",
+        "text": "We do not knowingly permit individuals below the minimum age to register for an account or participate in restricted features."
+      },
+      {
+        "type": "paragraph",
+        "text": "If we discover that a person below the required age has created an account, we may restrict the account and take appropriate steps concerning the associated personal information."
+      },
+      {
+        "type": "paragraph",
+        "text": "You may report an age-related concern through help@japahq.xyz."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Data Breaches",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "If we become aware of a personal-data breach, we will assess the incident and take appropriate steps to contain, investigate and mitigate its effects."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where required by the Nigeria Data Protection Act 2023, we will notify the Nigeria Data Protection Commission within the applicable timeframe and communicate with affected individuals where the legal threshold for notification is met."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Changes to This Privacy Policy",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may update this Privacy Policy to reflect changes in our services, data practices, technology or legal obligations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where changes materially affect how we process personal information, we will take reasonable steps to notify affected users and obtain consent where legally required."
+      },
+      {
+        "type": "paragraph",
+        "text": "The current version will be available at https://japahq.xyz/privacy."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Complaints and Contact",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "If you have a privacy concern or wish to exercise your data protection rights, contact:"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Kayefi Studios**\n**Registered legal name:** Japa Interactive\n**Address:** Liberty Estate, Independence Layout, Enugu\n**Privacy email:** help@japahq.xyz\n**Website:** [https://japahq.xyz](https://japahq.xyz)"
+      },
+      {
+        "type": "paragraph",
+        "text": "You may also have the right to lodge a complaint with the Nigeria Data Protection Commission."
+      }
+    ]
+  }
+]

@@ -1,0 +1,537 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Welcome to JAPA, an African-inspired competitive street-skating game operated by Kayefi Studios (\"Kayefi\", \"we\", \"us\" or \"our\")."
+      },
+      {
+        "type": "paragraph",
+        "text": "These Terms and Conditions (\"Terms\") govern your access to and use of JAPA, including its website, browser-based game, accounts, gameplay features, digital content and related services."
+      },
+      {
+        "type": "paragraph",
+        "text": "By creating an account, accessing or using JAPA, you confirm that you have read and accepted these Terms."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you do not agree with these Terms, you must not use JAPA."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Eligibility",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA is intended for individuals aged 18 years and above."
+      },
+      {
+        "type": "paragraph",
+        "text": "By registering, you confirm that:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You are at least 18 years old.",
+          "The information you provide is accurate.",
+          "You are legally permitted to use JAPA in your location.",
+          "You are not using another person's identity or account."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We may request reasonable information to verify age, identity or account ownership where necessary for security, fraud prevention or legal compliance."
+      },
+      {
+        "type": "paragraph",
+        "text": "We may restrict access where we reasonably believe that an account does not meet these eligibility requirements."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "User Accounts",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Some JAPA features require an account."
+      },
+      {
+        "type": "paragraph",
+        "text": "You are responsible for:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Providing accurate registration information.",
+          "Maintaining the confidentiality of your login credentials.",
+          "Protecting access to your account and devices.",
+          "Notifying us if you suspect unauthorised access.",
+          "Ensuring that your account is not used for fraudulent or prohibited activity."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You must not sell, rent, transfer or share your account for commercial purposes or to manipulate gameplay or competitions."
+      },
+      {
+        "type": "paragraph",
+        "text": "We may restrict or suspend accounts involved in impersonation, fraud, cheating, unauthorised access or other serious violations of these Terms."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Gameplay and Game Features",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA is a mobile-first, three-dimensional street-skating game in which players navigate game environments, avoid obstacles, collect in-game items, use power-ups and seek to achieve high scores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Features may include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Daily Runs and other gameplay modes.",
+          "Distance and score tracking.",
+          "Obstacles and environmental challenges.",
+          "Collectibles, including Oku.",
+          "Power-ups and gameplay enhancements.",
+          "Player progression.",
+          "Leaderboards and competitive features.",
+          "Digital access to game locations."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gameplay mechanics, scoring systems, available locations and other features may be updated to improve the experience, maintain fairness or address technical issues."
+      },
+      {
+        "type": "paragraph",
+        "text": "We will not intentionally misrepresent the functionality of a feature or the benefits of a digital purchase."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Digital Location Artifacts",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA may offer digital items called **Location Artifacts**."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Location Artifact provides access to a specified game location for a defined period."
+      },
+      {
+        "type": "paragraph",
+        "text": "Unless the purchase screen states otherwise:"
+      },
+      {
+        "type": "ordered",
+        "items": [
+          "The artifact must be successfully purchased before it can be activated.",
+          "The access period begins when the artifact is activated, not when it is purchased.",
+          "Activation consumes the artifact.",
+          "Access lasts for 168 consecutive hours (seven days) from activation.",
+          "The artifact cannot be exchanged for Naira or withdrawn as cash.",
+          "An activated artifact cannot be transferred to another account.",
+          "Access may be affected by temporary maintenance, technical interruptions or circumstances outside our reasonable control."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The purchase screen will display the location, price, access period and material restrictions before payment."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where an artifact is purchased but cannot be delivered or activated because of a technical or payment-processing failure attributable to us, we will investigate and provide an appropriate remedy, which may include restoring the purchase or issuing a refund where applicable."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Purchases and Payments",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA may offer digital products and access features for purchase using payment methods displayed at checkout."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before confirming a purchase, you will be shown the applicable price and description."
+      },
+      {
+        "type": "paragraph",
+        "text": "A payment is considered successful only when our systems receive and verify confirmation from the relevant payment provider."
+      },
+      {
+        "type": "paragraph",
+        "text": "We may use third-party payment service providers to process transactions. Their services may be subject to separate terms and privacy policies."
+      },
+      {
+        "type": "paragraph",
+        "text": "You agree that:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You will use a payment method you are authorised to use.",
+          "You will provide accurate payment information.",
+          "You will not initiate fraudulent or unauthorised transactions.",
+          "You will contact us if a payment is deducted but the purchased item is not delivered."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We do not store complete payment-card credentials on our own systems unless expressly disclosed and lawfully implemented."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Refunds and Payment Disputes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Refund requests will be assessed in accordance with applicable Nigerian law and the circumstances of the transaction."
+      },
+      {
+        "type": "paragraph",
+        "text": "You should contact help@japahq.xyz with your transaction reference and account details if:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You were charged more than once for the same purchase.",
+          "Payment was successful but the digital item was not delivered.",
+          "The transaction was unauthorised.",
+          "The purchase was affected by a material technical failure.",
+          "You believe a transaction was incorrectly processed."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We may request reasonable information to investigate a claim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nothing in these Terms removes any consumer right that cannot lawfully be excluded."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Competitions and Prize-Based Features",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA may develop competitive features involving rankings, qualifying conditions and rewards."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Important launch restriction:** Paid-entry competitions, player-funded prize pools and cash-redemption features are not available unless and until the relevant activities have received the required regulatory approvals and express written approval from the applicable payment provider."
+      },
+      {
+        "type": "paragraph",
+        "text": "Purchasing a Location Artifact does not, by itself, create an entitlement to enter a cash-prize competition or receive a cash reward."
+      },
+      {
+        "type": "paragraph",
+        "text": "If an authorised competition is introduced, it will be governed by separate Competition Rules displayed before participation. Those rules will explain:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Eligibility and participation requirements.",
+          "Any required purchase or entry conditions.",
+          "Competition duration.",
+          "Scoring and ranking methodology.",
+          "Prize funding and allocation.",
+          "Tie-breaking and result verification.",
+          "Disqualification conditions.",
+          "Cancellation and refund arrangements.",
+          "Reward distribution and any redemption conditions."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "No competition prize or cash-redemption entitlement is created merely by accessing ordinary gameplay or purchasing a Location Artifact."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Fair Play and Prohibited Conduct",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "You must use JAPA fairly and must not:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use bots, automated scripts or modified game clients.",
+          "Manipulate scores, distances, results or leaderboards.",
+          "Exploit bugs or vulnerabilities to obtain an unfair advantage.",
+          "Use multiple accounts to manipulate rankings or rewards.",
+          "Collude with other users to manipulate gameplay outcomes.",
+          "Attempt unauthorised access to JAPA systems.",
+          "Interfere with the availability or security of the game.",
+          "Impersonate another person.",
+          "Use JAPA for unlawful, fraudulent or abusive activity."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We may investigate suspected violations and take proportionate action, including invalidating affected results, restricting features or suspending an account."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where practical, we will provide a reason for significant account restrictions and an appropriate channel to request a review."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Intellectual Property",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA and its associated software, artwork, branding, characters, designs, audio, visual elements and other materials are owned by or licensed to Kayefi Studios."
+      },
+      {
+        "type": "paragraph",
+        "text": "We grant you a limited, personal, non-exclusive, non-transferable and revocable licence to access and use JAPA for its intended purpose."
+      },
+      {
+        "type": "paragraph",
+        "text": "You must not reproduce, distribute, modify, sell, commercially exploit or create derivative works from JAPA materials without our written permission, except where applicable law permits."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Service Availability and Updates",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We aim to maintain a reliable service but do not guarantee uninterrupted availability."
+      },
+      {
+        "type": "paragraph",
+        "text": "JAPA may occasionally be unavailable because of:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Scheduled maintenance.",
+          "Software updates.",
+          "Network or hosting failures.",
+          "Security incidents.",
+          "Device or browser compatibility issues.",
+          "Circumstances outside our reasonable control."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "We may modify or discontinue features where reasonably necessary for security, technical, commercial or legal reasons."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where a change materially affects a paid digital product already purchased, we will consider appropriate remedies in accordance with applicable law."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Suspension and Termination",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may suspend or terminate access where reasonably necessary because of:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Serious or repeated violations of these Terms.",
+          "Fraudulent payment activity.",
+          "Cheating or manipulation.",
+          "Security threats.",
+          "Unlawful use.",
+          "A legal or regulatory requirement."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Where appropriate, we may first issue a warning or restrict only the affected feature."
+      },
+      {
+        "type": "paragraph",
+        "text": "Termination does not automatically extinguish legitimate outstanding obligations owed to you. Any legitimate purchased entitlements or payment claims will be assessed in accordance with applicable law."
+      },
+      {
+        "type": "paragraph",
+        "text": "You may request account closure by contacting help@japahq.xyz or using the account deletion feature where available."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Privacy",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Our collection and use of personal information is explained in the JAPA Privacy Policy."
+      },
+      {
+        "type": "paragraph",
+        "text": "By using JAPA, you acknowledge that personal information may be processed for account management, gameplay operation, payment processing, security, fraud prevention, customer support and other purposes described in that policy."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Third-Party Services",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA may rely on third-party services for payment processing, hosting, analytics, authentication, security or other functions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Those services may operate under their own terms and privacy policies."
+      },
+      {
+        "type": "paragraph",
+        "text": "We are not responsible for independent third-party services to the extent permitted by applicable law. This does not exclude responsibility that we cannot legally exclude."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Disclaimers and Liability",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "JAPA is provided for entertainment purposes."
+      },
+      {
+        "type": "paragraph",
+        "text": "To the extent permitted by law, we are not responsible for losses caused solely by circumstances outside our reasonable control, including third-party network failures or interruptions to a user's internet connection."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nothing in these Terms excludes or limits liability for fraud, wilful misconduct, death or personal injury caused by negligence, or any other liability that cannot lawfully be excluded."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where we are legally responsible for a loss, our liability will be assessed in accordance with applicable law."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Changes to These Terms",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We may update these Terms to reflect changes to JAPA, applicable law, security requirements or business operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where a change is material, we will take reasonable steps to notify users before it takes effect."
+      },
+      {
+        "type": "paragraph",
+        "text": "Where required by law, we will obtain renewed acceptance."
+      },
+      {
+        "type": "paragraph",
+        "text": "The latest version will be made available through [Insert official policy URL]."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Governing Law and Disputes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "These Terms are governed by the laws of the Federal Republic of Nigeria, subject to any mandatory consumer protections applicable to you."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have a complaint, contact us first at help@japahq.xyz"
+      },
+      {
+        "type": "paragraph",
+        "text": "We will make reasonable efforts to investigate and resolve complaints promptly."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nothing in this section prevents a user from exercising a statutory right to approach a competent regulator or court."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "General Provisions",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "If any provision of these Terms is found unenforceable, the remaining provisions will continue to apply to the extent permitted by law."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our failure to enforce a provision does not constitute a permanent waiver of that provision."
+      },
+      {
+        "type": "paragraph",
+        "text": "You may not transfer your rights or obligations under these Terms without our written consent."
+      },
+      {
+        "type": "paragraph",
+        "text": "These Terms, together with any applicable additional rules and policies, form the agreement governing your use of JAPA."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Contact",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "For questions, complaints or requests relating to these Terms:"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Operator:** Kayefi Studios"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Legal entity:** Japa Interact"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Address:** Liberty Estate, Independence Layout"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Email:** help@japahq.xyz"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Website:** [https://japahq.xyz](https://japahq.xyz)"
+      }
+    ]
+  }
+]

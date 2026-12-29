@@ -1,6 +1,8 @@
-/** Set NEXT_PUBLIC_GAME_URL to Japa's live game subdomain before release. */
 export const GAME_URL =
-  process.env.NEXT_PUBLIC_GAME_URL ?? "https://play.REPLACE_WITH_GAME_DOMAIN";
+  process.env.NEXT_PUBLIC_GAME_URL ?? "https://play.japahq.xyz";
+
+export const FUNZY_URL =
+  process.env.NEXT_PUBLIC_FUNZY_URL ?? "https://funzy.japahq.xyz";
 
 export const WHATSAPP_BETA_URL =
   "https://chat.whatsapp.com/FcEenpO2aRsDBziPNFp9HC?s=cl&p=i&iam=2";
